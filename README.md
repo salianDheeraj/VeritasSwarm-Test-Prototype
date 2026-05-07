@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# VeritasSwarm 🌐⚖️
 
-## Getting Started
+> **AI That Questions Itself Before You Trust It.**
 
-First, run the development server:
+VeritasSwarm is a multi-agent AI dashboard designed to drastically reduce Large Language Model (LLM) hallucinations. Instead of relying on a single model's output, VeritasSwarm utilizes a specialized 3-agent debate architecture to research, challenge, and verify answers in real-time before presenting a final verdict to the user.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+![VeritasSwarm Tech Stack](https://img.shields.io/badge/Next.js-14-black?logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue?logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?logo=tailwind-css)
+![shadcn](https://img.shields.io/badge/shadcn-Radix-black)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🧠 The 3-Agent Architecture
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+VeritasSwarm simulates a real-time debate using three distinct agent personas:
 
-## Learn More
+1. **The Researcher (Blue):** Gathers initial data, pulls from retrieved documents, and formulates a preliminary, highly-detailed answer.
+2. **The Skeptic (Amber):** Actively hunts for logical fallacies, contradictions, unverified claims, and weak sourcing in the Researcher's output.
+3. **The Judge (Emerald):** Weighs the debate, verifies the facts against ground-truth data, resolves contradictions, and outputs a highly-confident, hallucination-free final response.
 
-To learn more about Next.js, take a look at the following resources:
+## ✨ Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Live Swarm Debate:** Watch the AI agents interact and refine their answers in real-time.
+- **Explainability Panel:** Complete transparency with a live evidence trail, contradiction logs, and verified source tracking.
+- **Confidence Scoring:** Dynamic confidence metrics based on the Judge's final evaluation.
+- **Modern UI/UX:** Built with a beautiful, Perplexity-inspired dark theme featuring subtle glassmorphism and modern typography.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🛠️ Tech Stack
 
-## Deploy on Vercel
+- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Components:** [shadcn](https://ui.shadcn.com/) (using Radix UI primitives)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🚀 Getting Started
+
+### Prerequisites
+
+Make sure you have Node.js (v18.17.0 or higher) installed.
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/yourusername/veritas-swarm.git](https://github.com/yourusername/veritas-swarm.git)
+   cd veritas-swarm
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+
+3. **Run the development server:**
+   ```bash
+   npm run dev
+
+4. **Open your browser:**
+   Navigate to [http://localhost:3000](http://localhost:3000)
